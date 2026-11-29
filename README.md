@@ -53,5 +53,5 @@ hugo new content reports/aci-YYYY-NN-short-name/index.md   # new report from the
 ## Contact
 
 - Medium: `https://medium.com/@<handle>`
-- LinkedIn: `<link>`
-- Consulting and collaboration: `<email>`
+- LinkedIn: `https://linkedin.com/in/zacharyabreucedano`
+- Consulting and collaboration: `zachary.abreucedano@gmail.com`
