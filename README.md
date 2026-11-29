@@ -6,38 +6,6 @@ Former U.S. Navy Cryptologic Technician (Collections) with CTI operations experi
 
 > **TLP:CLEAR** unless a document states otherwise. See [DISCLAIMER.md](DISCLAIMER.md).
 
----
-
-## Reports
-
-| # | Date | Title | Type | Detections | Medium |
-|---|------|-------|------|------------|--------|
-| 01 | 2026-12 | [APT42 / Charming Kitten: Threat Actor Profile](content/reports/aci-2026-01-apt42/) | Actor profile | Sigma | _pending_ |
-
-Full publishing plan: [ROADMAP.md](ROADMAP.md)
-
-## Repository layout
-
-```
-content/reports/   One folder per report: index.md, iocs/, detections/
-content/           Site pages (about, methodology)
-archetypes/        Report template used by `hugo new`
-detections/        Standalone Sigma and KQL content, indexed by ATT&CK technique
-tools/             Python utilities for collection, enrichment, and analysis
-templates/         Pre-publication gate and Medium cross-post checklist
-archive/           Curated academic work (clearly dated, not current assessments)
-setup.sh           One-time setup: installs Hugo and the PaperMod theme
-preview.sh         Live preview of the site
-```
-
-## Quick start
-
-```bash
-bash setup.sh     # once per machine or Codespace
-bash preview.sh   # live preview, drafts included
-hugo new content reports/aci-YYYY-NN-short-name/index.md   # new report from the template
-```
-
 ## How I write
 
 - Estimative language and confidence levels follow ICD 203 conventions. See [methodology](content/methodology.md).
