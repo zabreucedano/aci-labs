@@ -1,0 +1,41 @@
+baseURL = "https://YOURHANDLE.github.io/aci-labs/"
+locale = "en-us"
+title = "Zachary Abreu Cedano | ACI Labs"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowToc = true
+  ShowCodeCopyButtons = true
+  ShowBreadCrumbs = true
+  description = "Open-source cyber threat intelligence, detections, and tooling by Zachary Abreu Cedano."
+  mainSections = ["reports"]
+  ShowPostNavLinks = true
+
+[params.homeInfoParams]
+  Title = "ACI Labs | Abreu Cedano Intelligence Labs"
+  Content = "Open-source cyber threat intelligence by Zachary Abreu Cedano: threat actor profiles, sector assessments, Sigma/KQL detections, and analyst tooling. Every finding is built from open sources. TLP:CLEAR."
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/YOURHANDLE"
+[[params.socialIcons]]
+  name = "linkedin"
+  url = "https://www.linkedin.com/in/zacharyabreucedano"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.main]]
+  name = "Reports"
+  url = "/reports/"
+  weight = 1
+[[menu.main]]
+  name = "Methodology"
+  url = "/methodology/"
+  weight = 2
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 3

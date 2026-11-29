@@ -1,0 +1,12 @@
+# Never commit raw samples, drafts with work context, or secrets
+*.docx
+*.zip
+samples/
+drafts-private/
+.env
+__pycache__/
+.venv/
+.DS_Store
+public/
+resources/_gen/
+.hugo_build.lock
