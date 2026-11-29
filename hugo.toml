@@ -1,4 +1,4 @@
-baseURL = "https://YOURHANDLE.github.io/aci-labs/"
+baseURL = "https://zabreucedano.github.io/aci-labs/"
 locale = "en-us"
 title = "Zachary Abreu Cedano | ACI Labs"
 theme = "PaperMod"
@@ -19,7 +19,7 @@ theme = "PaperMod"
 
 [[params.socialIcons]]
   name = "github"
-  url = "https://github.com/YOURHANDLE"
+  url = "https://github.com/zabreucedano"
 [[params.socialIcons]]
   name = "linkedin"
   url = "https://www.linkedin.com/in/zacharyabreucedano"
