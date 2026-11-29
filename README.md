@@ -2,7 +2,7 @@
 
 Open-source cyber threat intelligence reporting, detection content, and analyst tooling by **Zachary Abreu Cedano** (ACI Labs).
 
-Former U.S. Navy Cryptologic Technician (Interpretive/Intelligence) with CTI operations experience supporting national-level missions, now a Senior SOC Analyst in the financial services sector. This repository is the public, unclassified body of work: every finding here is built from open sources and is reproducible.
+Former U.S. Navy Cryptologic Technician (Collections) with CTI operations experience supporting national-level missions, now a Senior SOC Analyst in the financial services sector. This repository is the public, unclassified body of work: every finding here is built from open sources and is reproducible.
 
 > **TLP:CLEAR** unless a document states otherwise. See [DISCLAIMER.md](DISCLAIMER.md).
 
@@ -52,6 +52,6 @@ hugo new content reports/aci-YYYY-NN-short-name/index.md   # new report from the
 
 ## Contact
 
-- Medium: `https://medium.com/@<handle>`
+- Medium: `https://medium.com/@zabreucedano`
 - LinkedIn: `https://linkedin.com/in/zacharyabreucedano`
 - Consulting and collaboration: `zachary.abreucedano@gmail.com`
