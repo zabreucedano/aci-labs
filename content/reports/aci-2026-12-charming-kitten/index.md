@@ -2,13 +2,18 @@
 title: "ACI-2026-12: Charming Kitten (APT42 / APT35) Threat Actor Profile"
 date: 2026-12-07
 draft: false
-report_id: ACI-2026-12
+report_id: ACI-2026-12-7
+
+{{< downloads >}}
 tlp: CLEAR
 attack_version: Enterprise v20
 summary: "Charming Kitten is an Iranian state-sponsored espionage group that targets people, not just systems. Its primary weapon is trust, built through fake personas over weeks or months before any technical attack."
 tags: ["APT42", "APT35", "Charming Kitten", "TA453", "Mint Sandstorm", "Iran", "TAMECAT", "NICECURL", "threat actor profile"]
 ShowToc: true
 TocOpen: false
+cover:
+  image: "cover.png"
+  alt: "ACI-2026-12 Charming Kitten cover"
 ---
 
 | Field | Detail |
