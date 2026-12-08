@@ -7,9 +7,11 @@
 
 # ACI Labs | Abreu Cedano Intelligence Labs
 
-Open-source cyber threat intelligence reporting, detection content, and analyst tooling by **Zachary Abreu Cedano** (ACI Labs).
+I find adversaries, work out how they operate, and turn that into decisions people can act on.
 
-Former U.S. Navy Cryptologic Technician (Collections) with CTI operations experience supporting national-level missions, now a Senior SOC Analyst in the financial services sector. This repository is the public, unclassified body of work: every finding here is built from open sources and is reproducible.
+For eight years I did that in the U.S. Navy as a Cryptologic Technician Collection (CTR) alongside the National Security Agency and U.S. Cyber Command: tracking nation-state cyber actors, leading 50+ cyber operations, and writing finished intelligence for senior leaders. Today I do it as a Senior SOC Analyst and Technical Project Manager in the financial services sector, leading investigations into business email compromise, identity attacks, and social engineering campaigns.
+
+**ACI Labs** is the public, unclassified side of that work: threat actor profiles, sector assessments, and tested Sigma/KQL detections. Every finding here is built from open sources and is reproducible.
 
 > **TLP:CLEAR** unless a document states otherwise. See [DISCLAIMER.md](DISCLAIMER.md).
 
