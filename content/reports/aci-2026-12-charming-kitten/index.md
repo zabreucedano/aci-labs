@@ -1,7 +1,6 @@
 ---
 title: "ACI-2026-12: Charming Kitten (APT42 / APT35) Threat Actor Profile"
 date: 2026-12-07
-lastmod: 2026-12-08
 draft: false
 report_id: ACI-2026-12
 tlp: CLEAR
@@ -659,10 +658,3 @@ This report is based exclusively on publicly available, unclassified sources. An
 
 ---
 *TLP:CLEAR. Open-source analysis in a personal capacity. IOCs (machine-readable): [iocs/iocs.csv](iocs/iocs.csv).*
-
-## Revision history
-
-| Date | Change |
-|------|--------|
-| 2026-12-07 | Initial publication. |
-| 2026-12-08 | Added two Sigma rules and KQL conversions (Section 7.2). No analytic judgments changed. |
