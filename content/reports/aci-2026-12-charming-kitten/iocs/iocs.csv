@@ -1,0 +1,15 @@
+type,value,cluster,first_seen,context,source
+domain,washinqtonpost.press,APT42,2021–24,Typosquat of The Washington Post; redirects to fake Google login,Mandiant 2024
+domain,ksview.top,APT42,Mar 2023,Redirector to a fake Gmail page targeting a freelance journalist,Mandiant 2024
+domain,honest-halcyon-fresher.buzz,APT42,Mar 2023,Fake Gmail login page,Mandiant 2024
+domain,nterview.site,APT42,Feb 2024,Redirector; women's rights activist targeted,Mandiant 2024
+domain,admin-stable-right.top,APT42,Feb 2024,Fake Gmail login page,Mandiant 2024
+url,cloudfilenow.online:8050/file_bgeu/document.pdf.lnk,APT42,2025–26,SpearSpecter LNK staging,"GBHackers, citing INDA"
+domain,synctimenow.org,APT42,2025–26,TAMECAT fallback domain,"GBHackers, citing INDA"
+ip,79.132.131.184,APT35 (Stormshield label),2025,Hosts 49 video-conferencing phishing domains,Stormshield
+domain,meet.go0gle.online,APT35 (Stormshield label),2025,Fake Google Meet / video-call pages,Stormshield
+domain,meet.video-connect.online,APT35 (Stormshield label),2025,Fake Google Meet / video-call pages,Stormshield
+github_account,Shinault23,APT35-linked,2022,Drokbk dead-drop resolver,Secureworks
+registry_run_key,Renovation,APT42,,TAMECAT persistence: Run key value name,INDA (via reporting)
+file_path,%LOCALAPPDATA%\Caches\ALL*.txt,APT42,,TAMECAT file-crawler output,INDA
+file_path,%LOCALAPPDATA%\Caches\FileCrawler.txt,APT42,,TAMECAT file-crawler output,INDA

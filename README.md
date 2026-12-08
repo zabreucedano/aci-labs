@@ -6,6 +6,13 @@ Former U.S. Navy Cryptologic Technician (Collections) with CTI operations experi
 
 > **TLP:CLEAR** unless a document states otherwise. See [DISCLAIMER.md](DISCLAIMER.md).
 
+## Reports
+
+| # | Date | Title | Type | Defender content |
+|---|------|-------|------|------------------|
+| 01 | 2026-12 | [ACI-2026-12: Charming Kitten (APT42 / APT35) Threat Actor Profile](https://acilabs.org/reports/aci-2026-12-charming-kitten/) | Actor profile | Hunt guidance, [IOCs](content/reports/aci-2026-12-charming-kitten/iocs/iocs.csv) |
+
+
 ## How I write
 
 - Estimative language and confidence levels follow ICD 203 conventions. See [methodology](content/methodology.md).
