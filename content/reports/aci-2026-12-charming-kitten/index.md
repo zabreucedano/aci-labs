@@ -2,7 +2,7 @@
 title: "ACI-2026-12: Charming Kitten (APT42 / APT35) Threat Actor Profile"
 date: 2026-12-07
 draft: false
-report_id: ACI-2026-12-7
+report_id: ACI-2026-12
 
 {{< downloads >}}
 tlp: CLEAR
