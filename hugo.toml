@@ -15,7 +15,7 @@ theme = "PaperMod"
 
 [params.homeInfoParams]
   Title = "Abreu Cedano Intelligence Labs"
-  Content = "Open-source cyber threat intelligence by **Zachary Abreu Cedano**, former U.S. Navy CTI analyst. Threat actor profiles, sector assessments, and tested Sigma/KQL detections, built only from public sources.\n\n[Read the reports](/reports/) [Methodology](/methodology/) [About](/about/)"
+  Content = "Open-source cyber threat intelligence by **Zachary Abreu Cedano**, a Navy veteran who spent eight years tracking nation-state cyber actors alongside NSA and U.S. Cyber Command. Threat actor profiles, sector assessments, and tested Sigma/KQL detections, built only from public sources.\n\n[Read the reports](/reports/) [Methodology](/methodology/) [About](/about/)"
 
 [params.label]
   text = "ACI Labs"
