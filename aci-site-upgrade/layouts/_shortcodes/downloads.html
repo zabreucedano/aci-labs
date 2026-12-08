@@ -1,4 +1,0 @@
-<div class="aci-downloads">
-{{- with .Page.Resources.GetMatch "iocs/*.csv" }}<a href="{{ .RelPermalink }}">Download IOCs (CSV)</a>{{ end }}
-{{- with .Page.Resources.Match "detections/*.yml" }}<a href="#72-detection-priorities">Sigma rules ({{ len . }})</a>{{ end }}
-</div>
