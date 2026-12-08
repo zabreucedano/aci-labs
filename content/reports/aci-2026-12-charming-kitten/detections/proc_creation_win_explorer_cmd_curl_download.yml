@@ -1,0 +1,47 @@
+title: Explorer Spawns Cmd Running Curl Download (Possible LNK Lure From WebDAV Share)
+id: e32640ec-d09e-4670-8825-bc74a139bd44
+related:
+    - id: e218595b-bbe7-4ee5-8a96-f32a24ad3468 # SigmaHQ: Suspicious Curl.EXE Download
+      type: similar
+status: experimental
+description: |
+    Detects cmd.exe launched directly by explorer.exe with a command line that uses curl to fetch a
+    remote resource and write it to disk. This matches the SpearSpecter (APT42 / Charming Kitten)
+    delivery chain, in which a search-ms link opens a WebDAV share showing a "PDF" that is actually an
+    LNK file; opening it runs cmd.exe and curl to retrieve the next stage before TAMECAT loads.
+    A user double-clicking a shortcut is the usual reason explorer.exe is the parent.
+references:
+    - https://acilabs.org/reports/aci-2026-12-charming-kitten/
+    - https://govextra.gov.il/national-digital-agency/cyber/research/spearspecter/
+    - https://darkatlas.io/blog/apt42-ai-assisted-phishing-tamecat-analysis
+author: Zachary Abreu Cedano (ACI Labs)
+date: 2026-12-07
+tags:
+    - attack.execution
+    - attack.t1204.002
+    - attack.command-and-control
+    - attack.t1105
+    - detection.emerging-threats
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith: '\explorer.exe'
+        Image|endswith: '\cmd.exe'
+    selection_curl:
+        CommandLine|contains: 'curl'
+    selection_remote:
+        CommandLine|contains:
+            - 'http://'
+            - 'https://'
+    selection_write:
+        CommandLine|contains:
+            - ' -o '
+            - ' -O '
+            - ' --output '
+            - ' --remote-name'
+    condition: all of selection_*
+falsepositives:
+    - Admin or developer shortcuts that download files with curl (uncommon from a plain Explorer double-click; baseline before alerting)
+level: medium

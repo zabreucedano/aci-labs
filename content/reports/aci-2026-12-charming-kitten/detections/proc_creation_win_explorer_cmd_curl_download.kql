@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where (InitiatingProcessFolderPath endswith "\\explorer.exe" and FolderPath endswith "\\cmd.exe") and ProcessCommandLine contains "curl" and (ProcessCommandLine contains "http://" or ProcessCommandLine contains "https://") and (ProcessCommandLine contains " -o " or ProcessCommandLine contains " -O " or ProcessCommandLine contains " --output " or ProcessCommandLine contains " --remote-name")

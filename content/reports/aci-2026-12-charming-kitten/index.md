@@ -318,7 +318,7 @@ The following indicators are drawn from publicly available threat intelligence r
 
 | Artifact | Cluster | Context | Source |
 |---|---|---|---|
-| HKCU\Software\Microsoft\Windows\CurrentVersion\Run\Renovation | APT42 | TAMECAT persistence | INDA (via reporting) |
+| Registry Run key named "Renovation" | APT42 | TAMECAT persistence | INDA (via reporting) |
 | ALL\*.txt or FileCrawler.txt in %LOCALAPPDATA%\Caches | APT42 | TAMECAT file-crawler output | INDA |
 
 ### 6.3 Behavioral IOCs: Platform Abuse Patterns.
@@ -362,6 +362,11 @@ Charming Kitten's APT42 cluster relies on social engineering, so awareness is yo
 - **If you suspect a compromise, ask your IT or security team to sign you out of all sessions,** not just change your password. Stolen session cookies can survive a password reset.
 
 ### 7.2 Detection Priorities
+
+**Sigma rules for this report** (validated with pySigma; convert to KQL, Splunk, or other backends with `sigma convert`):
+
+- [Microsoft Edge started headless with remote debugging port](detections/proc_creation_win_msedge_headless_remote_debugging.yml): TAMECAT session-cookie theft (T1539)
+- [Explorer spawns cmd running curl download](detections/proc_creation_win_explorer_cmd_curl_download.yml): SpearSpecter LNK lure from a WebDAV share (T1204.002, T1105)
 
 #### APT42
 
@@ -525,7 +530,7 @@ This report is based exclusively on publicly available, unclassified sources. An
 
 - DarkAtlas. SpearSpecter / TAMECAT report. July 19, 2026. <https://darkatlas.io/blog/apt42-ai-assisted-phishing-tamecat-analysis>
 
-- Pulsedive analysis of TAMECAT: "TAMECAT PowerShell Backdoor Targets Edge and Chrome: Login Credentials At Risk." Jan 30, 2026. https://blog.pulsedive.com/tamecat-analysis-of-an-iranian-powershell-based-backdoor/
+- Pulsedive analysis of TAMECAT, via GBHackers: "TAMECAT PowerShell Backdoor Targets Edge and Chrome: Login Credentials At Risk." Jan 30, 2026. https://gbhackers.com/tamecat-targets-edge-chrome-credentials/ (replace with the Pulsedive primary URL)
 
 - DomainTools Investigations. "Threat Intelligence Report: APT35 Internal Leak of Hacking Campaigns Against Lebanon, Kuwait, Turkey, Saudi Arabia, Korea, and Domestic Iranian Targets." Oct 2025. <https://dti.domaintools.com/threat-intelligence-report-apt35-internal-leak-of-hacking-campaigns-against-lebanon-kuwait-turkey-saudi-arabia-korea-and-domestic-iranian-targets/>
 

@@ -1,0 +1,45 @@
+title: Microsoft Edge Started Headless With Remote Debugging Port (Possible Session Cookie Theft)
+id: 75901db4-d275-4ea4-a20d-191eed0c3d9d
+related:
+    - id: b3d34dc5-2efd-4ae3-845f-8ec14921f449 # SigmaHQ: Browser Started with Remote Debugging
+      type: similar
+    - id: 3e8207c5-fcd2-4ea6-9418-15d45b4890e4 # SigmaHQ: Potential Data Stealing Via Chromium Headless Debugging
+      type: similar
+status: experimental
+description: |
+    Detects Microsoft Edge launched with a remote debugging port, either in headless mode or by a
+    script host or shell. TAMECAT (APT42 / Charming Kitten) has been reported to launch Edge headless
+    with remote debugging enabled (port 9222) and use the DevTools Protocol to read live session cookies,
+    which can survive a password reset. Legitimate developer and test-automation tooling also uses this flag.
+references:
+    - https://acilabs.org/reports/aci-2026-12-charming-kitten/
+    - https://darkatlas.io/blog/apt42-ai-assisted-phishing-tamecat-analysis
+    - https://www.techtimes.com/articles/321272/20260722/iranian-spies-now-use-ai-lures-telegram-c2-backdoor-that-survives-password-resets.htm
+author: Zachary Abreu Cedano (ACI Labs)
+date: 2026-12-07
+tags:
+    - attack.credential-access
+    - attack.t1539
+    - attack.t1555.003
+    - detection.emerging-threats
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_img:
+        Image|endswith: '\msedge.exe'
+        CommandLine|contains: '--remote-debugging-port'
+    selection_headless:
+        CommandLine|contains: '--headless'
+    selection_parent:
+        ParentImage|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+            - '\cmd.exe'
+            - '\wscript.exe'
+            - '\cscript.exe'
+    condition: selection_img and (selection_headless or selection_parent)
+falsepositives:
+    - Developer and QA tooling that drives Edge over the DevTools Protocol (Playwright, Puppeteer, Selenium, VS Code debugging)
+    - Enterprise automation or RPA platforms; baseline and exclude known parent paths and service accounts
+level: high

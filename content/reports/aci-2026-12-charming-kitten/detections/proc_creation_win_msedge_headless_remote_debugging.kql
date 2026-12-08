@@ -1,0 +1,2 @@
+DeviceProcessEvents
+| where (FolderPath endswith "\\msedge.exe" and ProcessCommandLine contains "--remote-debugging-port") and (ProcessCommandLine contains "--headless" or (InitiatingProcessFolderPath endswith "\\powershell.exe" or InitiatingProcessFolderPath endswith "\\pwsh.exe" or InitiatingProcessFolderPath endswith "\\cmd.exe" or InitiatingProcessFolderPath endswith "\\wscript.exe" or InitiatingProcessFolderPath endswith "\\cscript.exe"))
