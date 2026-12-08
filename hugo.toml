@@ -1,10 +1,10 @@
-baseURL = "https://zabreucedano.github.io/aci-labs/"
+baseURL = "https://acilabs.org/"
 locale = "en-us"
 title = "Zachary Abreu Cedano | ACI Labs"
 theme = "PaperMod"
 
 [params]
-  defaultTheme = "auto"
+  defaultTheme = "dark"
   ShowReadingTime = true
   ShowToc = true
   ShowCodeCopyButtons = true
@@ -14,8 +14,23 @@ theme = "PaperMod"
   ShowPostNavLinks = true
 
 [params.homeInfoParams]
-  Title = "ACI Labs | Abreu Cedano Intelligence Labs"
-  Content = "Open-source cyber threat intelligence by Zachary Abreu Cedano: threat actor profiles, sector assessments, Sigma/KQL detections, and analyst tooling. Every finding is built from open sources. TLP:CLEAR."
+  Title = "Abreu Cedano Intelligence Labs"
+  Content = "Open-source cyber threat intelligence by **Zachary Abreu Cedano**, former U.S. Navy CTI analyst. Threat actor profiles, sector assessments, and tested Sigma/KQL detections, built only from public sources.\n\n[Read the reports](/reports/) [Methodology](/methodology/) [About](/about/)"
+
+[params.label]
+  text = "ACI Labs"
+  icon = "/images/aci-mark.svg"
+  iconHeight = 28
+
+[params.assets]
+  favicon = "/favicon.svg"
+  favicon16x16 = "/favicon-16x16.png"
+  favicon32x32 = "/favicon-32x32.png"
+  apple_touch_icon = "/apple-touch-icon.png"
+
+[params.cover]
+  hiddenInList = false
+  responsiveImages = true
 
 [[params.socialIcons]]
   name = "github"

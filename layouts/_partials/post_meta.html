@@ -1,0 +1,21 @@
+{{- $meta := slice }}
+
+{{- with .Params.report_id }}
+    {{- $meta = $meta | append (printf "<span class='aci-id'>%s</span>" .) }}
+{{- end }}
+
+{{- with .Params.tlp }}
+    {{- $meta = $meta | append (printf "<span class='aci-tlp'>TLP:%s</span>" (upper .)) }}
+{{- end }}
+
+{{- if not .Date.IsZero -}}
+    {{- $meta = $meta | append (printf "<span title='%s'>%s</span>" (.Date | time.Format "2006-01-02T15:04:05-07:00") (.Date | time.Format (default ":date_long" site.Params.DateFormat))) }}
+{{- end }}
+
+{{- if (.Param "ShowReadingTime") -}}
+    {{- $meta = $meta | append (printf "<span>%s</span>" (i18n "read_time" .ReadingTime | default (printf "%d min" .ReadingTime))) }}
+{{- end }}
+
+{{- with $meta }}
+    {{- delimit . "&nbsp;·&nbsp;" | safeHTML -}}
+{{- end -}}
