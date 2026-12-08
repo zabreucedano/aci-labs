@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="static/images/aci-labs-logo-dark.svg">
+    <img src="static/images/aci-labs-logo-light.svg" alt="ACI Labs" width="360">
+  </picture>
+</p>
+
 # ACI Labs | Abreu Cedano Intelligence Labs
 
 Open-source cyber threat intelligence reporting, detection content, and analyst tooling by **Zachary Abreu Cedano** (ACI Labs).
